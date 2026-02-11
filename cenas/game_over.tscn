@@ -1,0 +1,30 @@
+[gd_scene load_steps=2 format=3 uid="uid://cbqstj2l06aj5"]
+
+[ext_resource type="Script" uid="uid://c1v4mo2eughw3" path="res://codigos/game_over.gd" id="1_sc4lk"]
+
+[node name="GameOver" type="Control"]
+layout_mode = 3
+anchors_preset = 0
+offset_right = 200.0
+offset_bottom = 128.0
+script = ExtResource("1_sc4lk")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 0
+offset_left = 60.0
+offset_top = 19.0
+offset_right = 147.0
+offset_bottom = 42.0
+theme_override_font_sizes/font_size = 16
+text = "Game Over"
+
+[node name="DoneButton" type="Button" parent="."]
+layout_mode = 0
+offset_left = 89.0
+offset_top = 84.0
+offset_right = 118.0
+offset_bottom = 104.0
+theme_override_font_sizes/font_size = 8
+text = "Done"
+
+[connection signal="pressed" from="DoneButton" to="." method="_on_done_button_pressed"]

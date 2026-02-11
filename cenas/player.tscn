@@ -1,0 +1,24 @@
+[gd_scene load_steps=5 format=3 uid="uid://cmu6akvhb6wmb"]
+
+[ext_resource type="Script" uid="uid://bvp3xsblk7h7p" path="res://codigos/player.gd" id="1_67aio"]
+[ext_resource type="Texture2D" uid="uid://ibyjn7e7epa2" path="res://tilesets.png" id="2_jmumq"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_wbllh"]
+atlas = ExtResource("2_jmumq")
+region = Rect2(16, 53, 8, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1xyha"]
+size = Vector2(4, 4)
+
+[node name="player" type="CharacterBody2D" groups=["player"]]
+z_index = 1
+collision_layer = 2
+motion_mode = 1
+script = ExtResource("1_67aio")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+texture = SubResource("AtlasTexture_wbllh")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+position = Vector2(0, 2)
+shape = SubResource("RectangleShape2D_1xyha")
